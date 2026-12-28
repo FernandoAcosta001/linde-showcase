@@ -1,0 +1,6 @@
+﻿muestra,clave_ageb,fecha_censal,variable,unidad,valor_original,estado,longitud,latitud,metodo,interseccion_parcial,seleccion_por_punto,personas_incluidas,personas_fuera
+f206c37f-7095-5c31-81f0-ec5562a53848,2402800010312,2020-03-15,POBTOT,personas,2460,observed,-101.01299932,22.15188352,centroid,no,fuera,0,2460
+f206c37f-7095-5c31-81f0-ec5562a53848,2402800011749,2020-03-15,POBTOT,personas,2471,observed,-101.01041486,22.15993955,centroid,sí,fuera,0,2471
+f206c37f-7095-5c31-81f0-ec5562a53848,2402800013054,2020-03-15,POBTOT,personas,1207,observed,-101.0041,22.15077212,centroid,no,fuera,0,1207
+f206c37f-7095-5c31-81f0-ec5562a53848,2402800013069,2020-03-15,POBTOT,personas,2090,observed,-101.00379431,22.15480673,centroid,sí,incluida,2090,0
+f206c37f-7095-5c31-81f0-ec5562a53848,2402800013088,2020-03-15,POBTOT,personas,3975,observed,-100.99732441,22.154786,centroid,no,fuera,0,3975

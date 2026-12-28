@@ -1,0 +1,15 @@
+{
+  "type": "Feature",
+  "properties": {
+    "name": "P · Apertura hipotética",
+    "ubicacion": "Boca de calle de las Cascadas en la calzada sur de Nereo. Nodo del plano local de OpenStreetMap, sin local ni puerta comprobados.",
+    "fecha": "2026-12-27T17:18:03.122973-06:00"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -101.003435,
+      22.154655
+    ]
+  }
+}

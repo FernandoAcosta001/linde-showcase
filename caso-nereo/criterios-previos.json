@@ -1,0 +1,93 @@
+{
+  "name": "Nereo · 170 / 220 / El Dorado 450 · P hipotética en Las Cascadas",
+  "base": "INEGI Marco Geoestadístico 2020, 24a y 24m",
+  "manzanas": [
+    "2402800013069001",
+    "2402800013069002",
+    "2402800013069003",
+    "2402800013069004",
+    "2402800013069005",
+    "2402800013069006",
+    "2402800013069007",
+    "2402800013069011",
+    "2402800013069012",
+    "2402800013069015",
+    "2402800013069016",
+    "2402800013069017",
+    "2402800013069020",
+    "2402800013069021",
+    "2402800013069022",
+    "2402800013069023",
+    "2402800013069024",
+    "2402800013069027",
+    "2402800013069028",
+    "2402800013069031",
+    "2402800013069034",
+    "2402800013069036",
+    "2402800013069037",
+    "2402800013069038",
+    "2402800013069040",
+    "2402800013069041",
+    "2402800013069042",
+    "2402800013069046",
+    "2402800013069047",
+    "2402800013069048"
+  ],
+  "oeste": [
+    [
+      -101.00522,
+      22.1523
+    ],
+    [
+      -101.00531,
+      22.15348
+    ],
+    [
+      -101.005355,
+      22.15355
+    ],
+    [
+      -101.00539,
+      22.15394
+    ],
+    [
+      -101.00542,
+      22.15407
+    ],
+    [
+      -101.00545,
+      22.15439
+    ]
+  ],
+  "punto": "Boca de calle de las Cascadas en la calzada sur de Nereo. Nodo del plano local de OpenStreetMap, sin local ni puerta comprobados.",
+  "fecha": "2026-12-27T17:18:03.122973-06:00",
+  "sup_m2": 404629.2382916817,
+  "extension_m": [
+    977.1461268370622,
+    691.8279434326105
+  ],
+  "bbox": [
+    -101.008922,
+    22.15229577,
+    -100.99941162,
+    22.15858431
+  ],
+  "poligono": "3069 al este de la línea entre manzanas 005/008, 006/009 y 034/010 más la manzana 015 completa",
+  "criterio": "Oferta sustitutiva de corte de cabello de caballero, incluyendo establecimientos mixtos con evidencia. No se filtra por precio. Clasificar por identidad y servicio. Dejar pendientes los casos sin corroboración.",
+  "perfil": "foot-walking",
+  "origin_policy": "census-snap-network-v1",
+  "alpha": 1,
+  "beta": 2,
+  "atractivo": 1,
+  "epsilon_s": 0.01,
+  "corte": null,
+  "radio_m": 500,
+  "separacion_m": 250,
+  "scian": "812110",
+  "edicion": "2023",
+  "margen_m": 0,
+  "sha256": {
+    "area.geojson": "f233f23c903968d7a6ef998999acd29f522c304c2425a524290a46440b8f922c",
+    "P.geojson": "05a9e3a81b5309a81a1d7e212034801837e290761e54a5663fafb1c9ebfd3b86"
+  }
+}
